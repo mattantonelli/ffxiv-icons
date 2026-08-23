@@ -21,6 +21,7 @@ If you are looking for user interface elements (e.g. anything that pops up in a 
 ```rb
 000000 - 000099: main commands/menu icons
 000100 - 000149: general actions, traits, and duty actions
+
 Class Actions
 000150 - 000199: gladiator actions
 000200 - 000249: pugilist actions
@@ -31,25 +32,30 @@ Class Actions
 000500 - 000549: arcanist actions
 000550 - 000599: arcanist pet actions
 000600 - 000649: rogue actions
+
 Other Actions
 000650 - 000699: extras section of actions & traits
 000700 - 000749: performance notes
 000750 - 000779: performance instruments
 000780 - 000789: unused
 000790 - 000799: squadron orders
+
 Role Abilities
 000800 - 000819: tank role abilities
 000820 - 000839: melee dps role abilities
 000840 - 000859: ranged dps role abilities
 000860 - 000879: caster dps role abilities
 000880 - 000899: healer role abilities
+
 Chocobo
 000900 - 000924: companion (chocobo) orders
 000925 - 000999: companion (chocobo) traits
+
 Gatherer Abilities
 001000 - 001049: miner abilities
 001050 - 001099: botanist abilities
 001050 - 001499: fisher abilities
+
 Crafter Abilities
 001500 - 001549: carpenter abilities
 001550 - 001599: blacksmith abilities
@@ -61,6 +67,7 @@ Crafter Abilities
 001850 - 001899: culinarian abilities
 001900 - 001924: shared gatherer abilities
 001925 - 001999: shared crafter abilities
+
 Job & Pet Actions
 002050 - 002074: warrior actions
 002075 - 002099: dragoon actions
@@ -98,11 +105,13 @@ Job & Pet Actions
 003650 - 003699: sage actions
 003700 - 003799: viper actions
 003800 - 003899: pictomancer actions
+
 Mount & Minion Actions
 004000 - 004399: mount action icons (green)
 004400 - 004999: minion action icons (blue)
-005100 - 005190: "spn"
+
 Traits
+005100 - 005190: unknown
 005200 - 005224: gladiator/paladin traits
 005225 - 005249: pugilist/monk traits
 005250 - 005274: marauder/warrior traits
@@ -137,14 +146,17 @@ Traits
 006825 - 006849: healer traits
 006850 - 006949: dps traits
 006950 - 006999: crafter shared traits
+
 Other Actions
 008000 - 008999: fashion accessory actions (purple)
 009000 - 009099: companion traits & pvp actions (overflow from following category)
 009100 - 009799: pvp actions
 009800 - 009899: pvp traits (defunct)
 009900 - 009999: pvp quick chat
+
 Status Effects
 010000 - 019599: status effects
+
 Other Actions (contined)
 019600 - 019799: event actions
 019800 - 019949: mount actions
@@ -154,7 +166,7 @@ Items
 020000 - 020199: crystals
 020200 - 020399: materia
 020400 - 020599: dark matter
-020600 - 050499: {{more items}}
+020600 - 050499: items
 050500 - 050599: housing exterior, roof fixtures
 050600 - 050699: housing exterior, walls
 050700 - 050799: housing exterior, windows
@@ -183,10 +195,10 @@ Items
 056975 - 057399: gear, chest (continued)
 057400 - 057799: gear, legs (continued)
 057800 - 057999: gear, feet (continued)
+
 058000 - 058299: fashion accessories (grey)
 058300 - 058499: gear crafted from flowers (continued)
 058500 - 058999: chocobo bardings
-
 059000 - 059399: mount actions
 059400 - 060000: minion (item icon)
 060001 - 060024: misc markers (includes physical damage, magical damage, special damage)
@@ -205,7 +217,7 @@ Items
 060541 - 060639: map markers (continued)
 060640 - 060649: status icons
 060650 - 060664: elemental icons
-060665 - 060669: pvp (says party list but has nothing to do with party list)
+060665 - 060669: pvp
 060670 - 060679: spear fishing harpoons
 060680 - 060719: npc indicators (continued)
 060720 - 060729: fate markers
@@ -216,7 +228,7 @@ Items
 060870 - 060879: grand company
 060880 - 060889: starting city (used in teleport menu)
 060890 - 060899: country image (used when choosing a starting class)
-060900 - 060999: map markers, continued
+060900 - 060999: map markers (continued)
 061000 - 061199: company logos (credits)
 061200 - 061209: signs, target to attack
 061210 - 061219: signs, target to bind
@@ -230,7 +242,7 @@ Items
 061320 - 061329: signs, target to ignore (large)
 061330 - 061339: signs, shapes (square, circle, plus, triangle) (large)
 061340 - 061349: waymarks (large)
-061350 - 061369: name plate icon (???)
+061350 - 061369: name plate icon
 061370 - 061376: pvp countdown (large)
 061377 - 061389: pvp team icon (large)
 061390 - 061399: npc markers
@@ -238,14 +250,14 @@ Items
 061410 - 061419: quest types
 061420 - 061429: journal base icons
 061430 - 061449: quest types (large)
-061450 - 061459: "leve fact" (defunct icons from 1.0)
+061450 - 061459: leve fact (defunct icons from 1.0)
 061460 - 061469: levequest grand company
 061470 - 061499: name plate icons
 061500 - 061549: online status
 061550 - 061599: online status (small)
 061600 - 061619: diety symbols
 061620 - 061634: diety symbols (large)
-061635 - 061649: "battle contents icon" (possibly old pvp icons)
+061635 - 061649: battle contents icon
 061650 - 061659: rival wings machines
 061660 - 061679: custom deliveries portraits
 061680 - 061689: hall of the novice cutouts
@@ -257,8 +269,8 @@ Items
 061800 - 061854: content finder (duty finder, party finder, world transfer)
 061855 - 061899: teleport categories
 061900 - 061919: allied society reputation icons
-061920 - 061939: "quest kind II" 
-061940 - 061959: "quest kind II" (large)
+061920 - 061939: quest kind II
+061940 - 061959: quest kind II (large)
 061960 - 061989: online status (continued)
 061990 - 061999: allied society reputation icons (continued)
 062000 - 062099: class/job icons
@@ -272,20 +284,20 @@ Items
 062570 - 062579: role base (party finder)
 062580 - 062599: role framed
 062600 - 062619: map region
-062620 - 062639: "map area sea"
-062640 - 062659: "map area forest"
-062660 - 062679: "map area wild"
-062680 - 062699: "map area rock"
-062700 - 062719: "map area lake"
-062720 - 062739: "map area dravania"
-062740 - 062799: "map area avalasia" (air)
+062620 - 062639: map area sea
+062640 - 062659: map area forest
+062660 - 062679: map area wild
+062680 - 062699: map area rock
+062700 - 062719: map area lake
+062720 - 062739: map area dravania
+062740 - 062799: map area avalasia
 062800 - 062899: gear set icons
 062900 - 062949: legacy achievement icons
 062950 - 062999: achievement icons
 063000 - 063150: hunt icons
-063151 - 063170: maps (pvp?)
+063151 - 063170: pvp maps
 063171 - 063180: ocean fishing route maps
-063181: map?
+063181: map
 063190 - 063199: submarine maps
 063200 - 063874: map overlays
 063875 - 064199: map markers (continued)
@@ -298,7 +310,7 @@ Items
 065900 - 065999: ocean fishing bonuses
 066000 - 066399: macro icons
 066400 - 066449: housing appeal categories
-066450 - 066499: "circle"?
+066450 - 066499: circle
 066500 - 066749: housing crops, vegetable/fruit/other
 066750 - 066999: housing crops, flowers
 067000 - 067999: fashion accessories, journal entry size
@@ -362,7 +374,7 @@ Items
 072610 - 072619: bozja duel portraits
 072620 - 072679: dawntrail trust portraits (vertical)
 072680 - 072739: dawntrail trust portraits (horizontal)
-072740 - 072999: "SDS party face"
+072740 - 072999: sds party face
 073000 - 073802: npc battle dialogue portraits
 073803 - 076000: all saints wake npc silhouettes
 076001 - 076039: mahjong tiles (standard)
@@ -421,7 +433,7 @@ Items
 113000 - 113999: wondrous tales
 114000 - 114099: new game+ categories
 114100 - 121694: new game+ ui
-120000 - 121694: pre-rendered text (i.e. 'quest accepted', 'duty commenced', 'reputation up!' etc.)
+120000 - 121694: pre-rendered text (e.g. quest accepted, duty commenced, reputation up)
 121695 - 121729: hall of the novice challenges
 121730 - 121879: pre-rendered text (continued)
 121880 - 121889: fish sizes
@@ -436,8 +448,8 @@ Customization
 
 142000 - 149999: pre-rendered text (continued)
 150000 - 169999: tutorials
-170000 - 180000: errors?
-180000 - 180039: letter grades (diadem?)
+170000 - 180000: errors
+180000 - 180039: letter grades
 180040 - 180049: chocobo racing hud
 180050 - 180059: various event rankings
 180060 - 180094: blunderville text
@@ -450,10 +462,10 @@ Customization
 191000 - 191999: portrait frames
 192000 - 192999: portrait decorations
 193000 - 193199: plate backgrounds
-193200 - 193653: ???
+193200 - 193653: unknown
 193654 - 193999: plate backgrounds (continued)
 194000 - 194299: plate patterns
-194300 - 194699: ??? (appears to be placeholder for future jobs)
+194300 - 194699: unknown
 194700 - 194999: plate patterns (continued)
 195000 - 195999: plate backings
 196000 - 196249: plate headers
@@ -468,7 +480,7 @@ Customization
 230110 - 230129: gpose stamps (triple triad)
 230130 - 230199: gpose stamps (birthday)
 230200 - 230299: gpose stamps (small deco)
-230300 - 230399: gpose stamps (large deco) (one in here is used as a strategy board object)
+230300 - 230399: gpose stamps (large deco)
 230400 - 230499: gpose stamps (symbols)
 230500 - 230599: gpose stamps (items)
 230600 - 230624: gpose stamps (quest markers)
@@ -481,7 +493,7 @@ Customization
 230850 - 230899: gpose stamps (job stones)
 230900 - 230963: class/job gpose stamps and strategy board objects
 230964 - 231049: fanfest gpose stamps + frames
-231050 - 233999: 10th anniversary gpose stamps + frames (no longer accessible)
+231050 - 233999: 10th anniversary gpose stamps + frames
 234000 - 234399: gpose stamps (minion drawings)
 234400 - 239999: gpose minion stamps + plate accents
 240000 - 240024: strategy board backgrounds
@@ -492,10 +504,10 @@ Customization
 242000 - 242499: beast master pet icons
 242500 - 242999: beast master monster icons
 243000 - 245999: beast master items
-246000 - 246099: "emote" (reaction)
+246000 - 246099: emote (reaction)
 246100 - 246199: emote, facial expressions
 246200 - 249999: emotes
-250000 - 251703: : hairstyles (CharaMakeCustomize)
+250000 - 251703: hairstyles (CharaMakeCustomize)
 ```
 
 ---
